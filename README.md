@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=520&lines=Building+Cloud+Based+Apps;FastAPI+%7C+Django+%7C+Node.js+%7C+C%2B%2B;Computer+Vision+%26+Applied+ML;Always+Learning+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=520&lines=Building+Cloud+Based+AI+Apps;FastAPI+%7C+Django+%7C+Node.js+%7C+Ollama;Computer+Vision+%26+Applied+ML;Always+Learning+🚀" />
 </p>
 
 
